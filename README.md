@@ -191,3 +191,6 @@ A GCS-style heartbeat with a custom system/component id sent to a single endpoin
 }
 ```
 
+## License
+
+This repository is released under the BSD 3-Clause License (SPDX: `BSD-3-Clause`). The full terms are in [`LICENSE`](./LICENSE).
